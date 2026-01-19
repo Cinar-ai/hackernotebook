@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: monospace;
+    background: #020617;
+    color: #e5e7eb;
+}
+.app {
+    max-width:600px;
+    margin: auto;
+    padding:20px;
+}
+.search, .form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #020617;
+    border: 1px solid #22c55e;
+    color: #22c55e;
+}
+.form button {
+    padding: 10px;
+    width: 100%;
+    background: #020617;
+    border: none;
+    cursor: pointer;
+
+}
+.note span{
+    color: #38bdf8;
+}
+.note button {
+position:absolute;
+right:5px;
+top:5px;
+background: none;
+border: none;
+color: #ef4444;
+cursor: pointer;
+}
+
+//# --- IGNORE ---
+// End of recent edits
